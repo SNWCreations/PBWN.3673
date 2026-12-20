@@ -1,0 +1,19 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?ZX=E5=A4=8F=E5=A4=9C=E4=B9=8B=E9=A3=8E?=
+ <snwcreations@qq.com>
+Date: Sun, 20 Dec 2026 19:51:58 +0800
+Subject: [PATCH] fix: bypass feature restriction
+
+
+diff --git a/PCL.Launcher/UI/Bridges/RestrictedFeaturesBridge.cs b/PCL.Launcher/UI/Bridges/RestrictedFeaturesBridge.cs
+index 6ca5e6bbb866431e11148d86ad3ba0d53c9434b6..8d81224340455682a88d18ca78d080c58c18297a 100644
+--- a/PCL.Launcher/UI/Bridges/RestrictedFeaturesBridge.cs
++++ b/PCL.Launcher/UI/Bridges/RestrictedFeaturesBridge.cs
+@@ -11,6 +11,7 @@ public sealed class RestrictedFeaturesBridge : IRestrictedFeatures
+ 
+     public bool Check(string feature)
+     {
++        if (true) return true; // PBWN.3673 - No restriction anymore
+         var assessment = _Assess();
+         if (!assessment.IsRestricted) return true;
+ 

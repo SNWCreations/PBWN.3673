@@ -8,10 +8,10 @@ Change default launcher auto-update behavior from DownloadAndAnnounce to Disable
 This prevents the launcher from automatically checking and downloading updates.
 
 diff --git a/PCL.Core/App/Config.cs b/PCL.Core/App/Config.cs
-index 69459b4b..5b87851c 100644
+index 4bcc57e7513258545b00247b4db25883ce1179a9..3e8cd8ee467792aa0d0389ab4c24c410a9861492 100644
 --- a/PCL.Core/App/Config.cs
 +++ b/PCL.Core/App/Config.cs
-@@ -115,7 +115,7 @@ public static partial class Config
+@@ -117,7 +117,7 @@ public static partial class Config
          /// <summary>
          /// 自动更新行为。
          /// </summary>
